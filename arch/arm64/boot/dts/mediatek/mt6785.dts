@@ -99,8 +99,8 @@ page_owner=on loop.max_part=7";
 			opp-microvolt = <1006250>;
 		};
 		opp15 {
-			opp-hz = /bits/ 64 <2000000000>;
-			opp-microvolt = <1031250>;
+			opp-hz = /bits/ 64 <2050000000>;
+			opp-microvolt = <1060000>;
 		};
 	};
 
@@ -168,8 +168,8 @@ page_owner=on loop.max_part=7";
 			opp-microvolt = <1081250>;
 		};
 		opp15 {
-			opp-hz = /bits/ 64 <2002000000>;
-			opp-microvolt = <1100000>;
+			opp-hz = /bits/ 64 <2100000000>;
+			opp-microvolt = <1140000>;
 		};
 	};
 
